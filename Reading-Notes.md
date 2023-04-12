@@ -15,3 +15,9 @@
 
 5. What is the CMOS battery?
 * a small battery that allows the CMOS to maintain its memory
+
+
+
+## Reading Class 04
+
+
