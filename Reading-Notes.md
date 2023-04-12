@@ -20,4 +20,16 @@
 
 ## Reading Class 04
 
+1. What is Ubuntu?
+* An Linux Operating System Distribution
+
+2. Why would you choose to install the LTS version over regular Ubuntu releases?
+* LTS or Long Term Support denotes that the LTS version is supported for 5 years. The regular version is released every 6 months and only supported for 9 months 
+
+3. What is the Ubuntu GNOME Shell?
+* GNOME Shell is the graphical interface. It is how the how the desktop environment is organized. 
+
+4. How do I install software from the command line?
+* type apt-get then the software name to install from the commandline.
+
 
