@@ -54,5 +54,37 @@
 ![](http://serversreview.net/wp-content/uploads/2013/11/different-operating-system-vectores.png)
 
 
+## Reading Class 06
+
+
+1.      What makes the Linksys WRT54GL famous?
+ * It's reliability, brand recognition and ability to load open source firmware
+
+2.     Given it’s age, why do people continue to buy the Linksys WRT54GL?
+* It's reliability, brand recognition and ability to load open source firmware
+
+3.     What does the “WRT54GL” stand for in the name?
+* Third-party tools like DD-WRT and OpenWrt
+
+4.     What did Linksys sell before routers?
+* Home networking kit with a 5-port switch and two LAN cards.
+
+5.     When did Linksys preview their first consumer router?
+* November 1999
+
+6.     Who suggested to name it a “router”?
+* Bill Gates
+
+7.     What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
+* It very difficult to flash with open source firmware. Protest and lawsuit ensued that caused Cisco to revert. 
+ 
+8.     Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
+* FCC rules affect only the 5GHz band
+
+9.     Does the WRT54GL model still get updates from Linksys?
+* Yes
+
+
+
 
 
