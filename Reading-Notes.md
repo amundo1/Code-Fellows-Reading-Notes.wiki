@@ -32,4 +32,27 @@
 4. How do I install software from the command line?
 * type apt-get then the software name to install from the commandline.
 
+## Reading Class 05
+
+
+1. Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
+* Shell, Terminal, CLI and Command Prompt are synonymous and are used in reference to the text interface to a computer. Coming from the historical context where large mainframe computers had terminals for users to interface with the machine with a screen and keyboard. Still widely used today, a systems command line interface provides a light weight, resource sparing, quick and efficient way to interact with programs.
+
+
+2. What are the commands to change directories, list the file’s contents and rename/move files? (Each of these tasks required its own program or command: one to change directories (cd), another to list their contents (ls), a third to rename or move files (mv), and so on.)
+* Described as a shell, the command line interface provides a single access to these "programs" / commands.
+
+
+3. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+* Relative path is dependent on current working directory and can only access related directories; Absolute paths follow the full path regardless of current working directory. "~" (starting from home directory) and "/" (starting from root directory) denote absolute paths.
+
+
+4. Explain what Linux is, using anything except English.
+
+
+![](https://aaronallen.wpenginepowered.com/wp-content/uploads/2011/04/Menu-Design-Dollar-Signs.jpg)
+![](http://serversreview.net/wp-content/uploads/2013/11/different-operating-system-vectores.png)
+
+
+
 
