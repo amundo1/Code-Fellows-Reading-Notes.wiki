@@ -85,6 +85,43 @@
 * Yes
 
 
+## Reading Class 07
 
 
 
+1. What is the Secure Shell (SSH) Protocol?
+* "The SSH protocol (also referred to as Secure Shell) is a method for secure remote login from one computer to another. It provides several alternative options for strong authentication, and it protects communications security and integrity with strong encryption. It is a secure alternative to the non-protected login protocols (such as [telnet](https://www.ssh.com/ssh/telnet), rlogin) and insecure file transfer methods (such as [FTP](https://www.ssh.com/ssh/ftp/))."
+
+(Tatu Ylonen: SSH - Secure Login Connections over the Internet. Proceedings of the 6th USENIX Security Symposium, pp. 37-42, USENIX, 1996.)
+
+2. What are the typical uses of the SSH protocol?
+
+"
+*    providing secure access for users and automated processes
+
+*    interactive and automated file transfers
+
+*    issuing remote commands
+
+*    managing network infrastructure and other mission-critical system components.
+"
+
+(Tatu Ylonen: SSH - Secure Login Connections over the Internet. Proceedings of the 6th USENIX Security Symposium, pp. 37-42, USENIX, 1996.)
+
+
+3. How does the SSH protocol work?
+* "The protocol works in the client-server model, which means that the connection is established by the SSH client connecting to the SSH server. The SSH client drives the connection setup process and uses public key cryptography to verify the identity of the SSH server. After the setup phase the SSH protocol uses strong symmetric encryption and hashing algorithms to ensure the privacy and integrity of the data that is exchanged between the client and server."
+
+4. How is the data kept safe when transmitted between the SSH client and server?
+* "The traffic between the communicating parties is protected with industry standard strong encryption algorithms (such as AES (Advanced Encryption Standard)), and the SSH protocol also includes a mechanism that ensures the integrity of the transmitted data by using standard hash algorithms (such as SHA-2 (Standard Hashing Algorithm))."
+
+
+
+5. What is SFTP?
+* "The [SFTP (SSH File Transfer Protocol)](https://www.ssh.com/ssh/sftp/) is probably the most widely used secure file transfer protocol today. It runs over SSH, and is currently documented in
+
+[draft-ietf-secsh-filexfer-02](https://www.ssh.com/hubfs/SSH%20Academy/draft-ietf-secsh-filexfer-02)"
+
+
+
+(Tatu Ylonen: SSH - Secure Login Connections over the Internet. Proceedings of the 6th USENIX Security Symposium, pp. 37-42, USENIX, 1996.)
