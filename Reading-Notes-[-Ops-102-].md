@@ -141,3 +141,54 @@
 
 
 
+## Reading Class 08
+
+1. What is an ISO File?
+* "An ISO file, often called an ISO image, is a single file that's a perfect representation of an entire CD, DVD, or BD. The entire contents of a disc can be precisely duplicated in a single ISO file."
+
+2. How do you write an ISO file to a CD, DVD, or removable media (like a thumb drive)?
+* The most common way to make use of an ISO file is to burn it to a CD, DVD, or BD disc. 
+
+3. How do you create an ISO file?
+* Utilize a program to create and ISO file from a collection of files
+
+4. How do you mount an ISO file?
+* "Mounting an ISO file is usually as simple as opening the file with something called a "disc emulator" and then choosing a drive letter that the ISO file should represent. "
+
+
+[source](https://www.lifewire.com/iso-file-2625923)
+
+
+
+
+## Reading Class 09
+
+
+1. What is the Command Prompt?
+* Windows Command Line Interpreter
+
+2. How do I access the Command Prompt?
+* Open Command Prompt from application menu or Run CMD
+
+3. What are some of the most commonly used commands?
+
+* chkdsk 
+* copy 
+* ftp 
+* del
+* format
+* ping
+* attrib
+* net
+* dir
+* help
+* shutdown
+
+4. What is Windows Power Shell?
+* "Windows PowerShell, an advanced command line interpreter available in recent Windows versions, supplements the command executing abilities available in Command Prompt. Windows PowerShell may eventually replace the Command Prompt in a future version of Windows."
+
+5. What is Windows Terminal?
+* "Windows Terminal is another Microsoft-approved way of using Command Prompt and PowerShell within the same tool. Terminal has replaced Command Prompt in Windows 11."
+
+
+
