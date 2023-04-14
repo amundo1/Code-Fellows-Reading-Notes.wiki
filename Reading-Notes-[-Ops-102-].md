@@ -125,3 +125,19 @@
 
 
 (Tatu Ylonen: SSH - Secure Login Connections over the Internet. Proceedings of the 6th USENIX Security Symposium, pp. 37-42, USENIX, 1996.)
+
+
+## Reading Class 08
+
+
+1. What is Windows Remote Desktop Connection?
+* The Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it. 
+
+2. What is RDP?
+* The Remote Desktop Protocol allows remote users to see and use Windows on a device in another location.
+
+3. What is the RDP port number?
+* TCP/UDP port 3389
+
+
+
