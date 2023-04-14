@@ -87,7 +87,7 @@
 
 ## Reading Class 07
 
-
+### SSH
 
 1. What is the Secure Shell (SSH) Protocol?
 * "The SSH protocol (also referred to as Secure Shell) is a method for secure remote login from one computer to another. It provides several alternative options for strong authentication, and it protects communications security and integrity with strong encryption. It is a secure alternative to the non-protected login protocols (such as [telnet](https://www.ssh.com/ssh/telnet), rlogin) and insecure file transfer methods (such as [FTP](https://www.ssh.com/ssh/ftp/))."
@@ -127,7 +127,7 @@
 (Tatu Ylonen: SSH - Secure Login Connections over the Internet. Proceedings of the 6th USENIX Security Symposium, pp. 37-42, USENIX, 1996.)
 
 
-## Reading Class 08
+### RDP
 
 
 1. What is Windows Remote Desktop Connection?
