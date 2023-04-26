@@ -17,3 +17,10 @@ Github provides a platform for opensource repositories. Utilizing github enables
 **VS Code**
 
 VS Code provides a powerful extensible cross-platform environment. Making VS code free and available across multiple operating systems has allowed developers to develop and debug code in a complete and comprehensive way.  
+
+
+## Reading Class 03
+
+[Introduction to Help Desk Support Roles](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779)
+
+It is important to understand what the Help Desk Support role entails because in my opinion, it is the entry point into the IT world. As the first line of defense and customer facing technician, the Help Desk Support role depends most on critical thinking and interpersonal skills while developing technical aptitude through experience. The ability to understand the needs of the customer and determine the tools to best solve the customers problem begins with the experience acquired through Help Desk Support Roles. 
