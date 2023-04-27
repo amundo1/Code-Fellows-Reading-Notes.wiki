@@ -35,3 +35,4 @@ Having a systematic approach to problem resolution in technology is the first st
 1. Determine likely causes from simple to complex
 1. Implement simple solutions first
 1. Test
+1. Develop preventative measures
