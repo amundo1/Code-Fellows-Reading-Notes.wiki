@@ -24,3 +24,14 @@ VS Code provides a powerful extensible cross-platform environment. Making VS cod
 [Introduction to Help Desk Support Roles](https://www.pearsonitcertification.com/articles/article.aspx?p=2260779)
 
 It is important to understand what the Help Desk Support role entails because in my opinion, it is the entry point into the IT world. As the first line of defense and customer facing technician, the Help Desk Support role depends most on critical thinking and interpersonal skills while developing technical aptitude through experience. The ability to understand the needs of the customer and determine the tools to best solve the customers problem begins with the experience acquired through Help Desk Support Roles. 
+
+
+## Reading Class 04
+
+[How to Troubleshoot – CompTIA A+ 220-902 – 5.5](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
+
+Having a systematic approach to problem resolution in technology is the first step to being effective and efficient. Methodologies and processes exist and when implemented, can reduce downtime. Developing troubleshooting experience will lead to gaining in-depth knowledge about systems.
+1. Identifying the problem from a high level is key
+1. Determine likely causes from simple to complex
+1. Implement simple solutions first
+1. Test
