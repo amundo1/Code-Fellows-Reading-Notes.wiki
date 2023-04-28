@@ -36,3 +36,9 @@ Having a systematic approach to problem resolution in technology is the first st
 1. Implement simple solutions first
 1. Test
 1. Develop preventative measures
+
+## Reading Class 05
+
+[What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
+
+- In 2017 I utilized Samba and the Server Message Block Protocol to interface Linux servers with windows 7 user endpoints, various test and measurement instruments and data acquisistion systems in a systems integration and test lab. This protocol proved valuable as it allowed multiple engineers to automate tests, collect, store and and analyze system data from their workstations in another office. 
