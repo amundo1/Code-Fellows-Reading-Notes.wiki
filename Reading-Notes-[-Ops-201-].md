@@ -42,3 +42,8 @@ Having a systematic approach to problem resolution in technology is the first st
 [What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
 
 - In 2017 I utilized Samba and the Server Message Block Protocol to interface Linux servers with windows 7 user endpoints, various test and measurement instruments and data acquisistion systems in a systems integration and test lab. This protocol proved valuable as it allowed multiple engineers to automate tests, collect, store and and analyze system data from their workstations in another office. 
+
+
+## Reading Class 06
+
+- Understanding the Windows Defender Security Center is important when ensuring client end-point security. While Windows Defender Security Center does not add any new features to Windows Defender, it collects many of the pre-existing Windows security and privacy settings and makes them easily accessible.
