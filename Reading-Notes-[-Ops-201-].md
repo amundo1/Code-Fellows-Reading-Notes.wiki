@@ -51,3 +51,10 @@ Having a systematic approach to problem resolution in technology is the first st
 ## Reading Class 07
 
 - While I "grew up" in engineering programming in C for embedded systems, I have utilized python and C# for interfacing with test and measurement instruments and automating systems integration testing. I was of the mindset that python was the tool I needed as a scripting language, but it is interesting to learn that for the automation of administrative tasks and configuration management bash and Powershell are the right tools for the job. This is also well known among thoe who intend to do harm. Understanding bash and Powershell is to understand a powerful scripting language that "can be used to do anything from harvest and steal passwords to mine cryptocurrency..." It has been fun learning bash and I look forward to learning powershell and to becoming more proficient in both linux and windows environments as a cybersecurity professional.
+
+
+## Reading Class 08
+
+[Windows Registry Demystified: What You Can Do With It](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
+
+-
