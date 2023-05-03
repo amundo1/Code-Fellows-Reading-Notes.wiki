@@ -57,4 +57,4 @@ Having a systematic approach to problem resolution in technology is the first st
 
 [Windows Registry Demystified: What You Can Do With It](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
 
-- Its interesting to learn that the Windows Registry is nothing more than a database of configuration files. Whenever I have encountered a problem where the solution I researched involved editing the registry, Im usually pretty weary. As the article says, its not dangerous to edit the registry as long as you know what you're doing. I can see how it will be useful to become more familiar with the Windows registry and the registry editor. 
+- Its interesting to learn that the Windows Registry is nothing more than a database of configuration files. Whenever I have encountered a problem where the solution I researched involved editing the registry, Im usually pretty wary. As the article says, its not dangerous to edit the registry as long as you know what you're doing. I can see how it will be useful to become more familiar with the Windows registry and the registry editor. 
