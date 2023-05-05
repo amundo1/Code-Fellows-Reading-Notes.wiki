@@ -71,8 +71,8 @@ Having a systematic approach to problem resolution in technology is the first st
 
 - Veeam Backup Free Edition is a tool for backing up virtual machines (VMs) in VMware and Hyper-V environments.
 - 3 Powerful features
---VeeamZip - creates backup from running VM with low backup storage requirements
---Powerful and Flexible Restores - supports several data recovery scenarios, beginning with recovery of a VM file and going all the way to restoring an entire VM. 
---Quick Migration (VMware) – Migrates a live VM between hosts or datastores with minimal downtime and without requiring clusters, shared storage, or even VMware vMotion or Storage vMotion
+1. VeeamZip - creates backup from running VM with low backup storage requirements
+1. Powerful and Flexible Restores - supports several data recovery scenarios, beginning with recovery of a VM file and going all the way to restoring an entire VM. 
+1. Quick Migration (VMware) – Migrates a live VM between hosts or datastores with minimal downtime and without requiring clusters, shared storage, or even VMware vMotion or Storage vMotion
 
 Veeam Backup Free Edition provides value in its simplicity and flexibility. With only starting to dabble in the world of VM, I cant help but wonder how much value Veeam really provides as VirtualBox comes preloaded with features like Snapshots and Backing up virtual hardware images in a .ova package. Perhaps as I learn more I will come to see more value in having a dedicated tool for creating backups for VMs.
