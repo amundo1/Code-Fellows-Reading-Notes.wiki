@@ -76,3 +76,7 @@ Having a systematic approach to problem resolution in technology is the first st
 1. Quick Migration (VMware) – Migrates a live VM between hosts or datastores with minimal downtime and without requiring clusters, shared storage, or even VMware vMotion or Storage vMotion
 
 Veeam Backup Free Edition provides value in its simplicity and flexibility. With only starting to dabble in the world of VM, I cant help but wonder how much value Veeam really provides as VirtualBox comes preloaded with features like Snapshots and Backing up virtual hardware images in a .ova package. Perhaps as I learn more I will come to see more value in having a dedicated tool for creating backups for VMs.
+
+## Reading Class 11
+
+- Lorem Ipsum
