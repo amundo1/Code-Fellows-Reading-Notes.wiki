@@ -92,14 +92,14 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 [Introduction to pfSense](https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
 
 - pfSense provides a low cost customizable solution to developing an open source router platform. pfSense can be installed on an old PC or an embedded device. With complete hardware control and a complete suite of common router implementations, pfSense can be used for the following applications:
-- LAN/WAN router
-- Internet cafes
-- Wireless hotspot (captive portal)
-- VPN router
-- Firewall
-- DHCP/DNS server
-- Wireless access point
-- Transparent squid proxy server
-- Multi wan router or load balancer
-- DNS blacklist
-- Port forwarding/NAT (network address translation)
+-- LAN/WAN router
+-- Internet cafes
+-- Wireless hotspot (captive portal)
+-- VPN router
+-- Firewall
+-- DHCP/DNS server
+-- Wireless access point
+-- Transparent squid proxy server
+-- Multi wan router or load balancer
+-- DNS blacklist
+-- Port forwarding/NAT (network address translation)
