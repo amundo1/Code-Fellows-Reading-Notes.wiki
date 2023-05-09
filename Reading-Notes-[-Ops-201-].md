@@ -86,3 +86,9 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 [How to Erase a Hard Drive Using DBAN](https://www.lifewire.com/how-to-erase-a-hard-drive-using-dban-2619148)
 
 - Lorem Ipsum
+
+## Reading Class 12
+
+[Introduction to pfSense](https://turbofuture.com/computers/Introduction-to-pfSense-An-Open-Source-Firewall-and-Router-Platform)
+
+- Lorem Ipsum
