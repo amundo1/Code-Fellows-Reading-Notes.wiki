@@ -103,3 +103,9 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 -- Multi wan router or load balancer
 -- DNS blacklist
 -- Port forwarding/NAT (network address translation)
+
+## Reading Class 13
+
+[Importance of Virtualization in the Amazon EC2 Cloud](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
+
+- Lorem Ipsum
