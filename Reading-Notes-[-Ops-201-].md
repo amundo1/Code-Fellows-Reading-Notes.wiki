@@ -114,5 +114,5 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 
 [How to remove malware from your Windows PC](https://www.pcworld.com/article/243818/how-to-remove-malware-from-your-windows-pc.html)
 
-- The key takeaway is to be sure your computer is no longer connected to the internet. Booting in safe mode vs using the recovery environment has been a topic of confusion in class. I am used to booting in safe mode and handling any issues from there. 
+- Be sure your computer is no longer connected to the internet. Booting in safe mode vs using the recovery environment has been a topic of confusion in class. I am used to booting in safe mode and handling any issues from there. 
 - It is important to maintain back ups but it is alsom important to make sure back ups are scanned and cleaned as well.
