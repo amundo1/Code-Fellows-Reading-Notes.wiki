@@ -109,3 +109,9 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 [Importance of Virtualization in the Amazon EC2 Cloud](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/)
 
 - Lorem Ipsum
+
+## Reading Class 14
+
+[How to remove malware from your Windows PC](https://www.pcworld.com/article/243818/how-to-remove-malware-from-your-windows-pc.html)
+
+- Lorem Ipsum
