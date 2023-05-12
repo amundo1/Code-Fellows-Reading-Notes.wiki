@@ -116,3 +116,18 @@ Veeam Backup Free Edition provides value in its simplicity and flexibility. With
 
 - Be sure your computer is no longer connected to the internet. Booting in safe mode vs using the recovery environment has been a topic of confusion in class. I am used to booting in safe mode and handling any issues from there. 
 - It is important to maintain back ups but it is alsom important to make sure back ups are scanned and cleaned as well.
+
+
+[THE WORK ISSUE  What Google Learned From Its Quest to Build the Perfect Team]
+(https://web.archive.org/web/20221125192300/https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
+
+- What are three key factors that contribute to psychologically safe teams?
+Communication
+Trust
+Empathy
+
+- Evaluate, with details, a previous professional setting (or team) you were in with regards to psychological safety.
+I have been in professional environments where communication was limited and unclear but you were expected to understand anyway. I could not trust that the guidance I was provided would lead to successful outcomes. 
+
+- What impact do teams that operate with a high degree of psychological safety have on their company and the team members?
+Team members are loyal and commited to achieving success in a psychologically safe professional environment. 
